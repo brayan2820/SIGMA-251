@@ -1,6 +1,6 @@
 # SIGMA-251 — IoT Environmental Monitoring System for Agriculture
 
-SIGMA-251 is an Internet of Things (IoT) environmental monitoring system developed as an undergraduate degree project. Its purpose is to collect, process, store, and visualize environmental data relevant to agricultural crop monitoring.
+SIGMA-251 is an Internet of Things (IoT) environmental monitoring system. Its purpose is to collect, process, store, and visualize environmental data relevant to agricultural crop monitoring.
 
 The system integrates environmental sensors, a field acquisition node, wireless communication, a web application, and cloud-based data storage. Its architecture supports operation during Internet connectivity interruptions by retaining data locally and synchronizing pending information when connectivity is restored.
 
